@@ -1,0 +1,65 @@
+.matched {
+  background-color: rgb(234 164 35 / 65%);
+}
+
+#todo-list {
+  list-style-type: none; /* 行先頭のリストマーカーを削除 */
+  padding-left: 0%; /* 空いた余白分を詰める */
+}
+
+#todo-list li {
+  display: flex;
+  align-items: center; /* 各行上下中央に揃える */
+  padding-right: 10%; /* Deleteボタンが右端まで行かないように */
+  margin-bottom: 8px;
+}
+
+label[for^="task-"] {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+  flex-shrink: 1;
+}
+
+.todo-content {
+  margin-left: 8px; /* チェックボックスとラベルの間に少し隙間を空ける */
+  flex-grow: 1;
+  flex-shrink: 1;
+  overflow-wrap: break-word; /* 英単語の途中で改行するとき単語ごと改行する */
+}
+
+.due-date {
+  flex-shrink: 0;
+  margin-right: 2.5%;
+  white-space: nowrap; /* 日付の途中で改行しないように */
+}
+
+label.completed .todo-content,
+label.completed .due-date {
+  color: rgb(9 177 9);
+  text-decoration: line-through;
+}
+
+/* bootstrapにより以下は実装済みとなる
+#sort-container {
+  position: relative;  メニューを絶対位置で指定するための基準点
+}
+
+#sort-options {
+  position: absolute;  sort-containerを基準に位置固定
+  top: 100%;  真下 
+  left: 0%;
+  border: 1px solid #ccc;  #cccは薄い灰色 
+  background-color: white;
+  z-index: 10;
+}
+*/
+
+.sort-option {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.dropdown-item.sort-option:hover {
+  background-color: aquamarine;
+}

@@ -1,0 +1,33 @@
+# Node modules はホスト側のものは不要
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Git関連
+.git/
+.gitignore
+
+# Docker関連
+Dockerfile
+.dockerignore
+
+# OS/エディタ
+.DS_Store
+.vscode/
+
+# テスト関連
+coverage/
+jest.config.js
+
+# ローカル開発用ファイル
+.env
+.env.local
+.env.*.local
+
+# build 時に毎回作り直す
+dist/
+
+# SQLite の WAL/SHM
+*.sqlite-wal
+*.sqlite-shm
+
